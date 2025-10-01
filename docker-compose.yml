@@ -1,0 +1,12 @@
+services:
+  ds-les-student:
+    image: aiteachingai/courses:datascience_les
+    ports:
+      - 8888:8888
+    environment:
+      - KAGGLE_USERNAME=mosemakoun
+      - KAGGLE_KEY=5009b1038ebd7bf31fe0fdfa02f968e9
+    volumes:
+      # TODO: Pas onderstaande folder aan (of voeg rijen toe) om je mappen op je pc zichtbaar te maken in je containers
+      # (het absolute pad is tot aan het :, erna is het het absolute pad op de container)
+      - C:\Users\Moise\OneDrive - ODISEE\ML\Machine-Learning:/workspace/student
